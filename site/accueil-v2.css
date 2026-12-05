@@ -1,0 +1,119 @@
+/* Proposition d'accueil. Styles isolés : les autres pages conservent leur mise en page. */
+.accueil-v2 { --v2-ink:#183d43; --v2-teal:#246c68; --v2-pale:#eaf0e9; --v2-paper:#faf8f4; --v2-rust:#ae432f; background:var(--v2-paper); color:var(--v2-ink); }
+.accueil-v2 .container { max-width:1200px; width:min(90%,1200px); }
+.accueil-v2 a:focus-visible, .accueil-v2 summary:focus-visible { outline:3px solid #ae432f; outline-offset:6px; border-radius:3px; }
+.accueil-v2 .site-header { background:rgba(250,248,244,.96); border-bottom:1px solid #dfe4dc; }
+.accueil-v2 .brand-logo { width:54px; height:54px; flex-basis:54px; }
+.accueil-v2 .brand-text span { font-size:.875rem; }
+.accueil-v2 .v2-kicker { font-family:Manrope,"Segoe UI",sans-serif; font-size:.875rem; line-height:1.6; letter-spacing:.11em; text-transform:uppercase; font-weight:600; color:var(--v2-teal); margin:0 0 1.4rem; }
+.accueil-v2 h1, .accueil-v2 h2, .accueil-v2 h3 { letter-spacing:-.025em; }
+.accueil-v2 h1 { font-size:clamp(3.2rem,5.6vw,5.6rem); line-height:1.02; margin:0 0 1.8rem; font-weight:500; }
+.accueil-v2 h1 em, .accueil-v2 h2 em { font-weight:500; font-style:italic; color:var(--v2-teal); }
+.accueil-v2 h2 { font-size:clamp(2.5rem,3.8vw,3.7rem); line-height:1.08; font-weight:500; }
+.accueil-v2 .v2-hero { padding:5.5rem 0 5rem; }
+.accueil-v2 .v2-hero-grid { display:grid; grid-template-columns:1.35fr 1fr; gap:4.5rem; align-items:center; }
+.accueil-v2 .v2-intro { font-size:1.1875rem; line-height:1.7; max-width:37rem; color:#304c4f; }
+.accueil-v2 .v2-audience { font-size:1rem; color:#4c6060; margin-top:1rem; max-width:35rem; }
+.accueil-v2 .v2-actions { display:flex; flex-wrap:wrap; gap:.9rem; margin-top:2rem; }
+.accueil-v2 .v2-button { display:inline-flex; justify-content:center; align-items:center; min-height:50px; padding:.85rem 1.4rem; border:1px solid var(--v2-ink); border-radius:5px; font-size:1rem; font-weight:500; text-align:center; transition:background .2s,color .2s; }
+.accueil-v2 .v2-primary { background:var(--v2-ink); color:#fff; }
+.accueil-v2 .v2-primary:hover { background:#28595d; }
+.accueil-v2 .v2-secondary { color:var(--v2-ink); background:transparent; }
+.accueil-v2 .v2-secondary:hover { background:#eaf0e9; }
+.accueil-v2 .v2-location { margin-top:1.5rem; font-size:.875rem; color:#4c6060; line-height:1.7; }
+.accueil-v2 .v2-visual { position:relative; min-height:510px; padding:2.5rem; color:#eef3ed; background:#183d43; border-radius:5px 70px 5px 5px; overflow:hidden; }
+.accueil-v2 .v2-visual::before { content:""; position:absolute; width:290px; height:290px; border:1px solid #47716e; border-radius:50%; right:-180px; top:-155px; }
+.accueil-v2 .v2-visual-heading span { font-size:.875rem; letter-spacing:.08em; color:#bcd3c9; }
+.accueil-v2 .v2-visual-heading strong { display:block; font-family:"Cormorant Garamond",Georgia,serif; font-size:2.6rem; line-height:1.1; font-weight:500; margin-top:.8rem; }
+.accueil-v2 .v2-network { width:calc(100% + 1.4rem); height:210px; margin:.2rem -.7rem; }
+.accueil-v2 .v2-visual figcaption { font-size:1rem; border-top:1px solid #527675; padding-top:1.1rem; line-height:1.6; }
+.accueil-v2 .v2-visual figcaption span { color:#bcd3c9; }
+.accueil-v2 .v2-section { padding:5.5rem 0; scroll-margin-top:110px; }
+.accueil-v2 .v2-services { border-top:1px solid #d9e0d9; }
+.accueil-v2 .v2-section-heading { display:grid; grid-template-columns:1fr 2fr; gap:3rem; align-items:start; margin-bottom:3.5rem; }
+.accueil-v2 .v2-section-heading .v2-kicker { padding-top:.5rem; }
+.accueil-v2 .v2-service-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3rem; }
+.accueil-v2 .v2-service { display:flex; flex-direction:column; align-items:flex-start; border-top:2px solid #aebfb4; padding-top:1.7rem; }
+.accueil-v2 .v2-service:first-child { border-color:var(--v2-rust); }
+.accueil-v2 .v2-service-symbol { width:44px; height:44px; margin-bottom:1.4rem; color:var(--v2-teal); }
+.accueil-v2 .v2-service-symbol svg { width:100%; height:100%; }
+.accueil-v2 .v2-small-label { text-transform:uppercase; font-size:.875rem; letter-spacing:.06em; font-weight:500; color:#4b6463; margin-bottom:.75rem; }
+.accueil-v2 .v2-service h3 { font-size:2.1rem; line-height:1.15; font-weight:500; margin-bottom:1.2rem; }
+.accueil-v2 .v2-service > p:not(.v2-small-label) { font-size:1rem; line-height:1.8; margin-bottom:1.4rem; color:#425958; }
+.accueil-v2 .v2-text-link { display:inline-block; font-size:1rem; line-height:1.65; color:var(--v2-teal); font-weight:600; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px; }
+.accueil-v2 .v2-text-link:hover { color:var(--v2-rust); }
+.accueil-v2 .v2-service .v2-text-link { margin-top:auto; }
+.accueil-v2 .v2-method { background:var(--v2-ink); color:#f5f5ee; }
+.accueil-v2 .v2-method-grid { display:grid; grid-template-columns:1fr 1.15fr; gap:6rem; }
+.accueil-v2 .v2-method .v2-kicker { color:#bad1c5; }
+.accueil-v2 .v2-method h2 em { color:#c2d7bc; }
+.accueil-v2 .v2-method-intro { color:#d5e0d8; font-size:1.125rem; line-height:1.8; margin:1.8rem 0; max-width:25rem; }
+.accueil-v2 .v2-method .v2-text-link { color:#eff3ea; }
+.accueil-v2 .v2-method-steps article { padding:0 0 1.8rem 1.75rem; border-left:1px solid #88a69a; margin-bottom:1.7rem; position:relative; }
+.accueil-v2 .v2-method-steps article:last-child { padding-bottom:0; margin-bottom:0; }
+.accueil-v2 .v2-method-steps article::before { content:""; width:9px; height:9px; position:absolute; background:#ef775b; left:-5px; top:.7rem; border-radius:50%; }
+.accueil-v2 .v2-method-steps h3 { font-size:1.85rem; font-weight:500; margin-bottom:.65rem; line-height:1.2; }
+.accueil-v2 .v2-method-steps p { color:#d5e0d8; font-size:1rem; line-height:1.8; }
+.accueil-v2 .v2-about-grid { display:grid; grid-template-columns:1fr 1fr; gap:6rem; }
+.accueil-v2 .v2-about-copy p { font-size:1.0625rem; line-height:1.9; margin-bottom:1.1rem; color:#425958; }
+.accueil-v2 .v2-about-copy .v2-text-link { margin-top:.6rem; }
+.accueil-v2 .v2-references { background:#fff; padding:4rem 0; border-top:1px solid #e0e5de; border-bottom:1px solid #e0e5de; }
+.accueil-v2 .v2-references .section-header { max-width:none; display:flex; align-items:baseline; gap:2rem; margin-bottom:2rem; }
+.accueil-v2 .v2-references .section-header h2 { font-size:2.5rem; }
+.accueil-v2 .v2-references .logo-grid { grid-template-columns:repeat(5,minmax(0,1fr)); gap:0 2rem; }
+.accueil-v2 .v2-references .logo-card { min-height:85px; border:0; border-radius:0; box-shadow:none; padding:1.1rem; }
+.accueil-v2 .v2-references .logo-card img { max-height:40px; opacity:.85; }
+.accueil-v2 .v2-resources { padding-bottom:0; }
+.accueil-v2 .v2-resources-panel { background:var(--v2-pale); border-radius:5px; padding:3.5rem; display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; }
+.accueil-v2 .v2-resources-panel p:not(.v2-kicker) { color:#425958; font-size:1.0625rem; line-height:1.8; }
+.accueil-v2 .v2-resources-panel .v2-resource-note { font-weight:600; margin-top:.8rem; }
+.accueil-v2 .v2-resource-links { display:flex; flex-direction:column; align-items:flex-start; gap:.9rem; margin-top:1.4rem; }
+.accueil-v2 .v2-contact-inner { text-align:center; max-width:850px; }
+.accueil-v2 .v2-contact h2 { font-size:clamp(3rem,5vw,4.6rem); }
+.accueil-v2 .v2-contact p:not(.v2-kicker):not(.v2-location) { color:#425958; margin:1.5rem 0; font-size:1.0625rem; line-height:1.8; }
+.accueil-v2 .v2-contact .v2-location { margin-top:1.5rem; }
+.accueil-v2 .site-footer { background:var(--v2-ink); }
+@media(min-width:1500px) { .accueil-v2 .v2-hero { padding:6.5rem 0; } }
+@media(max-width:1100px) {
+  .accueil-v2 .v2-hero-grid { gap:2rem; grid-template-columns:1.2fr 1fr; }
+  .accueil-v2 .v2-hero { padding:4rem 0; }
+  .accueil-v2 h1 { font-size:clamp(3.2rem,5.5vw,4.5rem); }
+  .accueil-v2 .v2-visual { padding:2rem; }
+  .accueil-v2 .v2-service-grid { gap:2rem; }
+  .accueil-v2 .v2-method-grid,.accueil-v2 .v2-about-grid { gap:3rem; }
+  .accueil-v2 .v2-resources-panel { gap:3rem; padding:3rem; }
+}
+@media(max-width:760px) {
+  .accueil-v2 .container { width:90%; }
+  .accueil-v2 .brand-text strong { font-size:1.1rem; }
+  .accueil-v2 .brand-text span { font-size:.875rem; max-width:225px; line-height:1.4; }
+  .accueil-v2 .brand { gap:.6rem; }
+  .accueil-v2 .brand-logo { width:44px; height:44px; flex-basis:44px; }
+  .accueil-v2 .header-inner { gap:.5rem; }
+  .accueil-v2 .v2-hero-grid,.accueil-v2 .v2-section-heading,.accueil-v2 .v2-method-grid,.accueil-v2 .v2-about-grid,.accueil-v2 .v2-resources-panel { grid-template-columns:1fr; gap:2.5rem; }
+  .accueil-v2 .v2-hero { padding:3.2rem 0; }
+  .accueil-v2 h1 { font-size:clamp(2.65rem,9vw,4rem); }
+  .accueil-v2 .v2-intro { font-size:1.125rem; }
+  .accueil-v2 .v2-actions { flex-direction:column; align-items:stretch; }
+  .accueil-v2 .v2-location { font-size:.875rem; }
+  .accueil-v2 .v2-visual { min-height:0; border-radius:5px 50px 5px 5px; padding:1.8rem; }
+  .accueil-v2 .v2-visual-heading strong { font-size:2.2rem; }
+  .accueil-v2 .v2-network { height:180px; }
+  .accueil-v2 .v2-section { padding:3.5rem 0; }
+  .accueil-v2 .v2-section-heading { gap:.5rem; margin-bottom:2rem; }
+  .accueil-v2 .v2-section-heading .v2-kicker { margin-bottom:.7rem; }
+  .accueil-v2 .v2-service-grid { grid-template-columns:1fr; gap:2.5rem; }
+  .accueil-v2 .v2-service h3 br { display:none; }
+  .accueil-v2 .v2-service-symbol { margin-bottom:1rem; }
+  .accueil-v2 .v2-method-steps article { padding-left:1.3rem; }
+  .accueil-v2 .v2-references .section-header { display:block; }
+  .accueil-v2 .v2-references .section-header p { margin-top:1rem; }
+  .accueil-v2 .v2-references .logo-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.5rem; }
+  .accueil-v2 .v2-references .logo-card { padding:.8rem; min-height:72px; }
+  .accueil-v2 .v2-resources-panel { padding:2rem 1.5rem; }
+  .accueil-v2 .v2-resources { padding-bottom:0; }
+  .accueil-v2 .footer-inner { align-items:flex-start; }
+}
+@media(prefers-reduced-motion:reduce) { .accueil-v2 * { scroll-behavior:auto !important; transition:none !important; } }
+
+.accueil-v2 .v2-method h2, .accueil-v2 .v2-method h3 { color:#f5f5ee; }

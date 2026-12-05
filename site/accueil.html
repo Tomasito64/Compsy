@@ -8,8 +8,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Psychologue du travail à Bordeaux | Thomas Salanova</title>
-    <meta name="description" content="Thomas Salanova, docteur en psychologie sociale et psychologue du travail. Conseil, formation et analyse de données RH à Bordeaux et partout en France.">
+    <title>Diagnostic RPS, formation et conseil à Bordeaux | Thomas Salanova</title>
+    <meta name="description" content="Diagnostic RPS et organisationnel, formation et analyse de données. Thomas Salanova accompagne directions et équipes RH, de Bordeaux à toute la France.">
     <meta name="robots" content="index,follow">
     <link rel="canonical" href="https://thomas-salanova.fr/">
 
@@ -59,6 +59,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css?v=20261010-services">
+    <link rel="stylesheet" href="accueil-v2.css?v=20261203">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5HN7LBWHMN"></script>
     <script>
@@ -69,7 +70,7 @@
       gtag('config', 'G-5HN7LBWHMN');
     </script>
   </head>
-  <body>
+  <body class="accueil-v2">
     <a class="skip-link" href="#contenu">Aller au contenu</a>
 
     <header class="site-header">
@@ -107,106 +108,83 @@
     </header>
 
     <main id="contenu">
-      <section class="hero">
-        <div class="container home-intro">
-          <div class="hero-text">
-            <p class="eyebrow">Psychologie &amp; Data</p>
-            <h1>Comprendre le travail pour faire &eacute;voluer durablement les organisations.</h1>
-            <div class="lead">
-              <p>Psychologue du travail et docteur en psychologie sociale du travail, j’accompagne les organisations par le conseil, la formation et l’analyse de données RH, à Bordeaux et partout en France.</p>
+      <section class="v2-hero" aria-labelledby="titre-accueil">
+        <div class="container v2-hero-grid">
+          <div class="v2-hero-copy">
+            <p class="v2-kicker">Psychologie du travail &amp; des organisations</p>
+            <h1 id="titre-accueil">Comprendre le travail.<br> <em>Construire la suite.</em></h1>
+            <p class="v2-intro">Diagnostic des risques psychosociaux, formation et analyse de données pour éclairer vos décisions et accompagner les changements.</p>
+            <p class="v2-audience">Aux côtés des directions, des équipes RH et des collectifs du public et du privé.</p>
+            <div class="v2-actions">
+              <a class="v2-button v2-primary" href="contact.html">Échanger sur votre situation</a>
+              <a class="v2-button v2-secondary" href="#interventions">Découvrir mes interventions</a>
             </div>
-            <div class="hero-actions">
-              <a class="btn primary" href="contact.html">Demander un &eacute;change</a>
-              <a class="btn ghost" href="prestations.html">D&eacute;couvrir mes interventions</a>
-            </div>
-            <ul class="trust-list" aria-label="Repères professionnels">
-              <li>Docteur en psychologie sociale du travail</li>
-              <li>Psychologue du travail</li>
-              <li>Data analyste</li>
-              <li>Bordeaux &bull; interventions en France</li>
-            </ul>
+            <p class="v2-location">Basé à Bordeaux · Nouvelle-Aquitaine et partout en France</p>
           </div>
+          <figure class="v2-visual">
+            <div class="v2-visual-heading"><span>Une démarche qui relie</span><strong>Le terrain.<br> Les données.<br> Les personnes.</strong></div>
+            <svg class="v2-network" viewBox="0 0 450 300" fill="none" aria-hidden="true" focusable="false">
+              <path d="M22 56C105 56 105 145 220 145S328 38 427 38M22 145H427M22 243C115 243 110 145 220 145S325 253 427 253" stroke="#88b3ab" stroke-width="1.5"/>
+              <path d="M125 94C168 112 176 145 220 145C281 145 293 87 336 61" stroke="#d7e8d9" stroke-width="3"/>
+              <circle cx="22" cy="56" r="8" fill="#d7e8d9"/><circle cx="22" cy="145" r="8" fill="#d7e8d9"/><circle cx="22" cy="243" r="8" fill="#d7e8d9"/>
+              <circle cx="125" cy="94" r="5" fill="#88b3ab"/><circle cx="134" cy="145" r="5" fill="#88b3ab"/><circle cx="130" cy="201" r="5" fill="#88b3ab"/>
+              <circle cx="220" cy="145" r="37" fill="#244f54" stroke="#88b3ab"/><circle cx="220" cy="145" r="15" fill="#ef775b"/>
+              <circle cx="336" cy="61" r="6" fill="#d7e8d9"/><circle cx="336" cy="145" r="6" fill="#d7e8d9"/><circle cx="336" cy="228" r="6" fill="#d7e8d9"/>
+              <circle cx="427" cy="38" r="11" fill="#d7e8d9"/><circle cx="427" cy="145" r="11" fill="#d7e8d9"/><circle cx="427" cy="253" r="11" fill="#d7e8d9"/>
+            </svg>
+            <figcaption>Pour comprendre ensemble.<br> <span>Et donner une suite aux constats.</span></figcaption>
+          </figure>
         </div>
       </section>
 
-
-      <section class="home-services" aria-labelledby="services-title">
+      <section class="v2-services v2-section" id="interventions" aria-labelledby="titre-interventions">
         <div class="container">
-          <h2 id="services-title" class="visually-hidden">Conseil, formation et analyse de données</h2>
-          <div class="home-service-grid">
-            <article class="home-service-card">
-              <span class="home-service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 10h23a5 5 0 0 1 5 5v11a5 5 0 0 1-5 5H19l-9 7v-7H8a5 5 0 0 1-5-5V15a5 5 0 0 1 5-5Z"/><path d="M14 17h13M14 23h9M36 19h3a6 6 0 0 1 6 6v11l-7-5"/></svg></span>
-              <h3>Conseil en psychologie du travail</h3>
-              <p>Comprendre les situations de travail, prévenir les risques psychosociaux et accompagner les transformations.</p>
-              <a href="prestations.html#conseil">Découvrir mes accompagnements<span aria-hidden="true"> →</span></a>
+          <div class="v2-section-heading"><p class="v2-kicker">Conseil · Formation · Data</p><h2 id="titre-interventions">Trois expertises.<br> Une même attention au travail réel.</h2></div>
+          <div class="v2-service-grid">
+            <article class="v2-service">
+              <div class="v2-service-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 8h26v19H20l-9 7v-7H7z"/><path d="M13 14h14M13 20h9"/></svg></div>
+              <p class="v2-small-label">Conseil &amp; accompagnement</p>
+              <h3>Comprendre,<br> et passer à l’action.</h3>
+              <p>Évaluer les risques psychosociaux et analyser le fonctionnement de votre organisation. Construire un plan d’action, accompagner sa mise en œuvre et suivre les avancées.</p>
+              <a class="v2-text-link" href="prestations.html#conseil">Diagnostic RPS et organisationnel</a>
             </article>
-            <article class="home-service-card">
-              <span class="home-service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 13c-6-5-13-5-19-3v28c7-2 13-1 19 3 6-4 12-5 19-3V10c-6-2-13-2-19 3Z"/><path d="M24 13v28M11 17l7 2M11 24l7 2M30 19l7-2M30 26l7-2"/></svg></span>
-              <h3>Formation</h3>
-              <p>Outiller les managers et les équipes pour agir sur les dynamiques collectives et la santé au travail.</p>
-              <a href="prestations.html#formation">Découvrir les formations<span aria-hidden="true"> →</span></a>
+            <article class="v2-service">
+              <div class="v2-service-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 9c-5-4-10-4-16-2v25c6-2 11-2 16 2 5-4 10-4 16-2V7c-6-2-11-2-16 2zM20 9v25M9 13l6 2M9 20l6 2M25 15l6-2M25 22l6-2"/></svg></div>
+              <p class="v2-small-label">Formation</p>
+              <h3>Des repères pour<br> agir au quotidien.</h3>
+              <p>Prévention des RPS, santé au travail, management et gestion des conflits. Des formations pour les managers et les équipes, adaptées à vos enjeux et aux situations rencontrées.</p>
+              <a class="v2-text-link" href="prestations.html#formation">Découvrir les formations</a>
             </article>
-            <article class="home-service-card">
-              <span class="home-service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7v34h35M15 33v-9M25 33V18M35 33V10"/><circle cx="15" cy="17" r="2"/><circle cx="25" cy="11" r="2"/><circle cx="35" cy="5" r="2"/></svg></span>
-              <h3>Analyse de données</h3>
-              <p>Donner du sens aux enquêtes et aux données RH pour éclairer les décisions.</p>
-              <a href="prestations.html#analyse-donnees">Explorer les prestations data<span aria-hidden="true"> →</span></a>
+            <article class="v2-service v2-service-data">
+              <div class="v2-service-symbol" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6v28h29M13 28V18M21 28V12M29 28V7"/><circle cx="13" cy="13" r="2"/><circle cx="21" cy="7" r="2"/></svg></div>
+              <p class="v2-small-label">Analyse de données</p>
+              <h3>Des données<br> qui éclairent vos choix.</h3>
+              <p>Donner du sens à vos enquêtes et à vos données RH. Croiser analyses quantitatives et qualitatives pour rendre les résultats lisibles et utiles à la décision.</p>
+              <a class="v2-text-link" href="prestations.html#analyse-donnees">Explorer l’accompagnement data</a>
             </article>
           </div>
         </div>
       </section>
 
-<section class="home-context"><div class="container">          <div class="hero-card">
-            <div class="card-inner">
-              <p class="card-title">Domaines d&apos;intervention</p>
-              <p class="card-value">&Eacute;valuation des risques psychosociaux (RPS) &bull; performance collective &bull; accompagnement au changement &bull; aide &agrave; la d&eacute;cision (analyse de donn&eacute;es comportementales) &bull; sant&eacute; au travail</p>
-              <p class="card-title">Types d&apos;accompagnement</p>
-              <p class="card-value">Ateliers &bull; formations &bull; conf&eacute;rences &bull; conseils organisationnels &bull; missions &bull; &eacute;valuations organisationnelles (diagnostics, audits)</p>
-              <p class="card-title">Publics accompagn&eacute;s</p>
-              <p class="card-value">Entreprises &bull; institutions publiques &bull; collectifs de travail &bull; &eacute;quipes dirigeantes</p>
-            </div>
-          </div>
-</div></section>
-      <section class="section situations-section">
-        <div class="container">
-          <div class="section-header section-header-wide">
-            <p class="eyebrow">Quand me solliciter&nbsp;?</p>
-            <h2>Des situations de travail &agrave; comprendre et &agrave; faire &eacute;voluer</h2>
-            <p>Mon intervention part de vos questions concr&egrave;tes, de votre contexte et des personnes concern&eacute;es.</p>
-          </div>
-          <div class="situation-grid">
-            <article class="situation-card">
-              <span class="situation-number">01</span>
-              <h3>Tensions ou d&eacute;sengagement</h3>
-              <p>Comprendre ce qui fragilise le collectif et retrouver des rep&egrave;res de fonctionnement partag&eacute;s.</p>
-            </article>
-            <article class="situation-card">
-              <span class="situation-number">02</span>
-              <h3>Transformation organisationnelle</h3>
-              <p>Anticiper les effets humains du changement et construire des modalit&eacute;s d&apos;accompagnement adapt&eacute;es.</p>
-            </article>
-            <article class="situation-card">
-              <span class="situation-number">03</span>
-              <h3>RPS et sant&eacute; au travail</h3>
-              <p>Objectiver les facteurs de risque et faire &eacute;merger des actions de pr&eacute;vention ancr&eacute;es dans le travail r&eacute;el.</p>
-            </article>
-            <article class="situation-card">
-              <span class="situation-number">04</span>
-              <h3>Donn&eacute;es RH difficiles &agrave; interpr&eacute;ter</h3>
-              <p>Croiser enqu&ecirc;tes, indicateurs et donn&eacute;es qualitatives pour mieux comprendre et d&eacute;cider.</p>
-            </article>
-          </div>
-          <div class="callout home-callout">
-            <div>
-              <h3>Votre situation ne rentre pas dans une case&nbsp;?</h3>
-              <p>Un premier &eacute;change permet de clarifier votre besoin et d&apos;identifier la forme d&apos;accompagnement pertinente.</p>
-            </div>
-            <a class="btn primary" href="contact.html">Parler de votre situation</a>
+      <section class="v2-method v2-section" aria-labelledby="titre-demarche">
+        <div class="container v2-method-grid">
+          <div><p class="v2-kicker">Du diagnostic à la mise en œuvre</p><h2 id="titre-demarche">Le diagnostic<br> est un <em>point de départ.</em></h2><p class="v2-method-intro">Comprendre ce qui se joue, puis aider votre organisation et vos équipes à construire la suite.</p><a class="v2-text-link" href="contact.html?objet=conseil">Parlons de votre projet</a></div>
+          <div class="v2-method-steps">
+            <article><h3>Éclairer les situations de travail</h3><p>Une démarche cadrée avec un comité de pilotage, qui croise questionnaires et entretiens selon le contexte pour comprendre les facteurs de risque et les dynamiques organisationnelles.</p></article>
+            <article><h3>Construire des actions réalisables</h3><p>Définir les priorités, les responsables, les échéances et les objectifs mesurables. Associer les équipes aux sujets sur lesquels elles peuvent contribuer, grâce à la facilitation.</p></article>
+            <article><h3>Accompagner dans la durée</h3><p>Suivre le plan d’action avec le comité de pilotage, soutenir les changements et ajuster la démarche à la réalité du travail.</p></article>
           </div>
         </div>
       </section>
 
-      <section class="section alt">
+      <section class="v2-about v2-section" aria-labelledby="titre-approche">
+        <div class="container v2-about-grid">
+          <div><p class="v2-kicker">Thomas Salanova</p><h2 id="titre-approche">La rigueur de la recherche.<br> Le sens du terrain.</h2></div>
+          <div class="v2-about-copy"><p>Docteur en psychologie sociale du travail et des organisations, psychologue du travail et data analyst, j’articule analyse des données et compréhension des situations vécues.</p><p>J’interviens en indépendant, seul ou avec des consultants de mon réseau, selon la nature et l’ampleur de la mission. Je peux ainsi mobiliser des compétences complémentaires lorsque l’intervention le nécessite.</p><p>J’associe les professionnels à la réflexion et à la construction des actions. Je m’appuie sur leur expérience du terrain et je facilite les échanges pour que chacun puisse s’exprimer, proposer des idées et contribuer aux changements qui concernent son travail.</p><a class="v2-text-link" href="parcours.html">Découvrir mon parcours et mon approche</a></div>
+        </div>
+      </section>
+
+      <section class="section alt v2-references">
         <div class="container">
           <div class="section-header">
             <h2>Exp&eacute;rience</h2>
@@ -237,7 +215,16 @@
         </div>
       </section>
 
+      <section class="v2-resources v2-section" aria-labelledby="titre-ressources">
+        <div class="container v2-resources-panel">
+          <div><p class="v2-kicker">Un espace pour apprendre et partager</p><h2 id="titre-ressources">Les connaissances<br> se partagent.</h2></div>
+          <div><p>Retrouvez mes supports de formation et des ressources pour prolonger les échanges, approfondir un sujet ou nourrir votre réflexion.</p><p class="v2-resource-note">En libre accès, sans inscription.</p><div class="v2-resource-links"><a class="v2-text-link" href="formations.html">Retrouver un support de formation</a><a class="v2-text-link" href="ressources.html">Explorer les ressources</a></div></div>
+        </div>
+      </section>
 
+      <section class="v2-contact v2-section" aria-labelledby="titre-contact">
+        <div class="container v2-contact-inner"><p class="v2-kicker">Commençons par votre situation</p><h2 id="titre-contact">Qu’aimeriez-vous<br> faire évoluer ?</h2><p>Un besoin de diagnostic, de formation ou d’analyse de données ?<br> Échangeons sur votre contexte et sur la manière dont je peux vous accompagner.</p><a class="v2-button v2-primary" href="contact.html">Parler de votre besoin</a><p class="v2-location">Bordeaux · Nouvelle-Aquitaine · Interventions partout en France</p></div>
+      </section>
     </main>
 
     <footer class="site-footer">
